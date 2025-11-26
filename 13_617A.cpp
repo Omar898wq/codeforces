@@ -1,4 +1,5 @@
-//Elephant //no
+//Elephant noo
+
 #include <iostream>
 using namespace std;
 
@@ -6,14 +7,11 @@ int main(){
 
     int x; cin >> x;
 
-    int e = 0;
+    int count = 0;
 
-    if ( x%5 !=0 )
+    if (x % 5 == 0)
     {
-        e ++;
+        count ++;
     }
 
-    cout << e;
-    
-    
 }
