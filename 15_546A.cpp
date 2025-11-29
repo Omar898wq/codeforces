@@ -1,19 +1,31 @@
-// A. Soldier and Bananas no
+// A. Soldier and Bananas
 #include <iostream>
 using namespace std;
 
 int main(){
+
+    int k; cin >> k;
+    int n; cin >> n;
+    int w; cin >> w;
     
-    int b;
-    int arr[b];
+    int cost = 0;
 
-    int m, n;
-    cin >> b >> m >> n;
-
-    for (int i = 0; i < n; i++)
+    for (int i = 1; i <= w; i++)
     {
-        arr[i+1];
+        cost = cost + (i * k);
     }
+
+    if (cost <= n)
+    {
+        cout << "0";
+    }else
+    {
+        cout << cost - n;
+    }
+    
+    
+
+    
     
     
 }
